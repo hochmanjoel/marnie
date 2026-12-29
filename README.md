@@ -1,4 +1,6 @@
-<img src="assets/banner.jpg" alt="Phone screenshot of a Signal chat with Marnie: a numbered morning task list, a sheet sync after the reply “done editing”, and a Sunday review reminder." width="75%">
+<p align="center">
+  <img src="assets/banner.jpg" alt="Phone screenshot of a Signal chat with Marnie: a numbered morning task list, a sheet sync after the reply “done editing”, and a Sunday review reminder." width="75%">
+</p>
 
 # Marnie
 
