@@ -1,0 +1,49 @@
+# dependencies (bun install)
+node_modules
+
+# output
+out
+dist
+*.tgz
+
+# code coverage
+coverage
+*.lcov
+
+# logs
+logs
+*.log
+report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
+
+# dotenv environment variable files
+.env
+.env.*
+!.env.example
+
+# credentials
+.envrc
+*.pem
+*.key
+*.p12
+*credentials*.json
+# Google service account key downloads: <project>-<12 hex characters>.json
+*-????????????.json
+*service-account*.json
+
+# caches
+.eslintcache
+.cache
+*.tsbuildinfo
+
+# IntelliJ based IDEs
+.idea
+
+# Finder (MacOS) folder config
+.DS_Store
+
+# Railway volume data (local dev)
+data/
+signal-data/
+
+# Claude Code session storage
+.claude/

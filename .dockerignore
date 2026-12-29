@@ -1,0 +1,17 @@
+# Keep credentials, runtime data, and git history out of the image
+**/.env
+**/.env.*
+**/.envrc
+**/*.pem
+**/*.key
+**/*.p12
+**/*credentials*.json
+**/*service-account*.json
+**/*-????????????.json
+data/
+signal-data/
+.git
+.claude/
+node_modules
+**/*.log
+**/.DS_Store

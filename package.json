@@ -1,0 +1,24 @@
+{
+  "name": "marnie",
+  "version": "2026.05.12",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node-cron": "^3.0.11"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.91.1",
+    "fuse.js": "^7.1.0",
+    "google-auth-library": "^10.6.2",
+    "google-spreadsheet": "^5.2.0",
+    "node-cron": "^4.2.1"
+  },
+  "overrides": {
+    "es-toolkit": "^1.53.1"
+  }
+}
